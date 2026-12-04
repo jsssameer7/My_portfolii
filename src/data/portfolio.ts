@@ -1,3 +1,8 @@
+import amsImg from '../assets/images/project_ams_dashboard_1796385854407.jpg';
+import ecommerceImg from '../assets/images/project_ecommerce_store_1796385875924.jpg';
+import farmerImg from '../assets/images/project_farmer_support_1796385876437.jpg';
+import electronicsImg from '../assets/images/project_electronics_compare_1796385875768.jpg';
+
 export interface ProjectItem {
   id: string;
   index: string;
@@ -38,7 +43,7 @@ export const PROFILE = {
   name: 'Shaik Sameer',
   handle: '@jsssameer7',
   githubUrl: 'https://github.com/jsssameer7',
-  portraitPath: '/assets/aistudio/download_f7231839.jpeg',
+  portraitPath: `${import.meta.env.BASE_URL}assets/aistudio/download_f7231839.jpeg`,
   headlineKicker: 'Computer Science Student · Aspiring Software Developer',
   roles: [
     'Software Developer',
@@ -172,7 +177,7 @@ export const PROJECTS: ProjectItem[] = [
     repoUrl: 'https://github.com/jsssameer7',
     statusLabel: 'Coming Soon',
     accentHex: '#F2B705',
-    imagePath: '/src/assets/images/project_ams_dashboard_1796385854407.jpg',
+    imagePath: amsImg,
     previewType: 'ams',
   },
   {
@@ -195,7 +200,7 @@ export const PROJECTS: ProjectItem[] = [
     repoUrl: 'https://github.com/jsssameer7',
     statusLabel: 'Live Demo',
     accentHex: '#38BDF8',
-    imagePath: '/src/assets/images/project_ecommerce_store_1796385875924.jpg',
+    imagePath: ecommerceImg,
     previewType: 'ecommerce',
   },
   {
@@ -218,7 +223,7 @@ export const PROJECTS: ProjectItem[] = [
     repoUrl: 'https://github.com/jsssameer7',
     statusLabel: 'Live Demo',
     accentHex: '#34D399',
-    imagePath: '/src/assets/images/project_farmer_support_1796385876437.jpg',
+    imagePath: farmerImg,
     previewType: 'agriculture',
   },
   {
@@ -241,7 +246,7 @@ export const PROJECTS: ProjectItem[] = [
     repoUrl: 'https://github.com/jsssameer7',
     statusLabel: 'Live Demo',
     accentHex: '#A78BFA',
-    imagePath: '/src/assets/images/project_electronics_compare_1796385875768.jpg',
+    imagePath: electronicsImg,
     previewType: 'comparison',
   },
 ];

@@ -56,7 +56,7 @@ export function BackgroundVideo({ onPausedChange }: BackgroundVideoProps) {
           muted={isMuted}
           playsInline
           preload="auto"
-          src="/assets/aistudio/lv_7520603541795343677_20261111093117_3f3e25bf.mp4"
+          src={`${import.meta.env.BASE_URL}assets/aistudio/lv_7520603541795343677_20261111093117_3f3e25bf.mp4`}
           className="h-full w-full object-cover object-center"
         />
         {/* Measured contrast scrim + radial vignette so transparent text boxes remain legible */}
